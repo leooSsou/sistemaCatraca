@@ -1,0 +1,44 @@
+# Segredos e configurações locais
+.env
+.env.*
+*.local.json
+config.local.*
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+dist/
+build/
+*.spec
+
+# .NET / C#
+bin/
+obj/
+.vs/
+*.user
+
+# Node.js
+node_modules/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
